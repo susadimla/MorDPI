@@ -1,0 +1,5 @@
+# Windows betikleri CRLF olmadan düzgün çalışmayabilir (goto etiketleri)
+*.bat text eol=crlf
+*.apk binary
+*.exe binary
+*.ico binary

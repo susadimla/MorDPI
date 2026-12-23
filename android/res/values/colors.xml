@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#050308</color>
+    <color name="surface">#110B1A</color>
+    <color name="line">#2A1D40</color>
+    <color name="text">#F3EEFC</color>
+    <color name="muted">#A498BC</color>
+    <color name="violet">#8B3DFF</color>
+    <color name="lilac">#C4A1FF</color>
+    <color name="alarm">#FF8FB1</color>
+</resources>

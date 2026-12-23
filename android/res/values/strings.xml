@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MorDPI</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+    <string name="failed">Başlatılamadı</string>
+    <string name="tap_to_start">Başlatmak için düğmeye dokun</string>
+    <string name="tap_to_stop">Kapatmak için düğmeye dokun</string>
+    <string name="turn_on">Başlat</string>
+    <string name="turn_off">Kapat</string>
+    <string name="no_permission">Çalışması için VPN iznini onaylaman gerekiyor</string>
+    <string name="broken">Tünel beklenmedik biçimde kapandı</string>
+    <string name="delay">Ek gecikme</string>
+    <string name="links">Bağlantı</string>
+    <string name="data">Veri</string>
+    <string name="site">Denenecek site</string>
+    <string name="try_it">Siteyi dene</string>
+    <string name="try_hint">Bir sitenin açılıp açılmadığını buradan dene</string>
+    <string name="bad_site">Geçerli bir adres yaz, örneğin discord.com</string>
+    <string name="trying">%1$s deneniyor…</string>
+    <string name="opens">%1$s açılıyor (%2$d ms).</string>
+    <string name="no_reply">%1$s yanıt vermedi.</string>
+    <string name="redirected">%1$s başka bir sayfaya yönlendiriliyor.</string>
+    <string name="while_off">MorDPI kapalı.</string>
+    <string name="excluded">Kapsam dışı uygulamalar</string>
+    <string name="excluded_hint">Bankalar ve oyunlar için</string>
+    <string name="excluded_about">İşaretlediklerin MorDPI\'yi atlar ve doğrudan bağlanır. VPN açıkken çalışmayan banka uygulamaları ve gecikmeye duyarlı oyunlar için kullan.</string>
+    <string name="none">Yok</string>
+    <string name="search">Uygulama ara</string>
+    <string name="loading">Uygulamalar yükleniyor…</string>
+    <string name="no_apps">Bu adla uygulama yok</string>
+    <string name="back">Geri</string>
+    <string name="channel">Çalışma durumu</string>
+    <string name="notification">MorDPI açık</string>
+</resources>

@@ -1,0 +1,7 @@
+# İmza anahtarı: asla yükleme
+*.keystore
+*.jks
+
+# Derleme çıktıları
+android/build/
+*.idsig
